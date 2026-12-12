@@ -17,12 +17,17 @@ public final class LingaPlugin extends JavaPlugin {
         saveDefaultConfig();
         Alerts alerts = new Alerts();
         var manager = getServer().getPluginManager();
+        RaidGuard raid = null;
+        if (getConfig().getBoolean("raid.enabled")) {
+            raid = new RaidGuard(this);
+            manager.registerEvents(raid, this);
+        }
         manager.registerEvents(new MovementChecks(this, alerts), this);
         manager.registerEvents(new ExtraChecks(alerts), this);
         manager.registerEvents(new CombatChecks(this, alerts), this);
         manager.registerEvents(new BlockChecks(alerts), this);
         manager.registerEvents(new PlayerChecks(this, alerts), this);
-        getCommand("linga").setExecutor(new LingaCommand(alerts));
+        getCommand("linga").setExecutor(new LingaCommand(alerts, raid));
         if (getConfig().getBoolean("checks.nuker.enabled")) {
             manager.registerEvents(new NukerCheck(this, alerts), this);
         }
