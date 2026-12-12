@@ -1,0 +1,13 @@
+name: LingaAntiCheat
+version: 0.1.0
+main: io.github.linga.LingaPlugin
+api-version: '26.3'
+permissions:
+  linga.alerts:
+    default: op
+  linga.admin:
+    default: op
+commands:
+  linga:
+    description: Linga help, alerts and player stats
+    permission: linga.admin
