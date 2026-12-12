@@ -1,0 +1,56 @@
+checks:
+  speed:
+    enabled: true
+    max-blocks-per-move: 0.75
+    buffer: 5
+  reach:
+    enabled: true
+    max-distance: 3.5
+    player-max-distance: 3.2
+  autoclicker:
+    enabled: true
+    max-cps: 20
+  nuker:
+    enabled: true
+    max-blocks-per-tick: 3
+  killaura:
+    enabled: true
+  autooffhand:
+    enabled: true
+  autotool:
+    enabled: true
+  badpackets:
+    enabled: true
+  fastuse:
+    enabled: true
+  instabreak:
+    enabled: true
+  invalidsprint:
+    enabled: true
+  namespoof:
+    enabled: true
+  spammer:
+    enabled: true
+  scaffold:
+    enabled: true
+  fly:
+    enabled: true
+  spider:
+    enabled: true
+  phase:
+    enabled: true
+  nofall:
+    enabled: true
+  timer:
+    enabled: true
+  antikb:
+    enabled: true
+  aimbot:
+    enabled: true
+  criticals:
+    enabled: true
+  autototem:
+    enabled: true
+  cheststealer:
+    enabled: true
+disabled-checks: []   # for example ["Scaffold B"]
