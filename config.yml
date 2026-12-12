@@ -54,3 +54,11 @@ checks:
   cheststealer:
     enabled: true
 disabled-checks: []   # for example ["Scaffold B"]
+raid:
+  enabled: true
+  max-new-players-per-10s: 8
+  lockdown-minutes: 5
+  max-attempts-per-ip: 6      # in 30 seconds
+  max-accounts-per-ip: 3
+  max-messages-per-5s: 5
+  max-repeated-messages: 3
