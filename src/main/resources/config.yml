@@ -10,6 +10,7 @@ checks:
   autoclicker:
     enabled: true
     max-cps: 20
+    min-spread: 0.4     # lower is more lenient
   nuker:
     enabled: true
     max-blocks-per-tick: 3
