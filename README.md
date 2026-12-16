@@ -27,7 +27,7 @@ All checks are untested and alert only.
 | Criticals A | Critical hits without falling |
 | AutoTotem A | Replacing a totem too fast |
 | ChestStealer A | Looting chests too fast |
-| AutoClicker A | Too many attacks a second |
+| AutoClicker A, B | Too many attacks a second, or attacks spaced too evenly |
 | AutoOffhand A | Offhand changes while sprinting |
 | AutoTool A | Switching slot as mining starts |
 | BadPackets 1, 5 | Impossible head angle or view distance |
@@ -87,6 +87,7 @@ Edit `plugins/LingaAntiCheat/config.yml`, then restart.
 | `checks.reach.player-max-distance` | `3.2` | Limit for hits on players, allowing for lag |
 | `checks.autoclicker.enabled` | `true` | Turns AutoClicker A on or off |
 | `checks.autoclicker.max-cps` | `20` | Most attacks allowed per second |
+| `checks.autoclicker.min-spread` | `0.4` | Least click variation allowed. Lower is more lenient |
 | `checks.nuker.enabled` | `true` | Turns Nuker A on or off |
 | `checks.nuker.max-blocks-per-tick` | `3` | Raise or disable if you use vein-miner plugins |
 
@@ -121,3 +122,10 @@ Unlike the cheat checks, this **does block** players and messages:
 Staff can use `/linga lockdown on` or `off`. Settings are under `raid` in `config.yml`. Behind a proxy, set up IP forwarding first, or everyone may appear to share one IP.
 
 This does **not** stop DDoS attacks. Use your host's DDoS protection or a filtering proxy for those.
+
+## Staff tools
+
+Alerts are saved to `plugins/LingaAntiCheat/alerts.csv`. Download that file, then either:
+
+- run `python tools/analyze.py alerts.csv` for a summary, or
+- download `tools/dashboard.html`, open it in a browser and choose the file.
